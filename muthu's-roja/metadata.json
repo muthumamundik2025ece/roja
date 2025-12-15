@@ -1,0 +1,7 @@
+{
+  "name": "Muthu's Roja",
+  "description": "A real-time voice conversational AI using Gemini 2.5 Native Audio Streaming.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
